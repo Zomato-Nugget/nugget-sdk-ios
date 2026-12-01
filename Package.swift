@@ -17,8 +17,8 @@ let package = Package(
         // Main Nugget binary
         .binaryTarget(
             name: "Nugget",
-            url: "https://github.com/Zomato-Nugget/nugget-sdk-ios/releases/download/4.5.53-Nugget/Nugget.xcframework.zip",
-            checksum: "f5f728731bfdd9e7aaddf23ecf7706a74f5c932feac3258068d31a624b377db4"
+            url: "https://github.com/Zomato-Nugget/nugget-sdk-ios/releases/download/4.5.54-Nugget/Nugget.xcframework.zip",
+            checksum: "8c96c2037430bf1aed10c85ab4185d47b7618002af41d287fcd460ebbbcec712"
         ),
         .target(
             name: "NuggetSDK",
